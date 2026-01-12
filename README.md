@@ -48,7 +48,7 @@ Using multiple independent datasets, the study examines long term temperature tr
 
 ### MUBAS / MET Malawi Local Temperature Data
 - Monthly records from Bvumbwe, Chitedze, and Chitipa
-- Time span: Approximately 25 years
+- Time span: Approximately 32 years
 
 ---
 
